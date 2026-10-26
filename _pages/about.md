@@ -27,6 +27,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<blockquote class="epigraph">
+  <p>We may look into that window on the mind as through a glass darkly, but what we are beginning to discern there looks very much like a reflection of the world.</p>
+  <cite>Shepard (1990), p.&nbsp;213</cite>
+</blockquote>
+
 Hello! I’m Alicia, a PhD student in computational cognitive neuroscience, advised by [Tyler Bonnen](https://tzler.github.io/). I research how the brain builds structured models of the world from experience, how these models are selectively and idiosyncratically activated when processing new information, and how biased models can be updated through new experiences.
 
 Previously, I was advised by [Yuan Chang (YC) Leong](https://mcnlab.uchicago.edu) and [Xuechunzi Bai](https://baixuechunzi.github.io/uchicago/) at the University of Chicago, where I received my BA in Philosophy and BS in Computer Science.

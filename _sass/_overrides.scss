@@ -93,3 +93,36 @@ html[data-theme="dark"] {
 .news {
   margin-bottom: 2.5rem;
 }
+
+/* EB Garamond (latin subset) for the epigraph, self-hosted — macOS ships
+   no Garamond, so a plain font stack falls back to Georgia. */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/eb-garamond-latin.woff2") format("woff2");
+}
+
+/* Epigraph at the top of the homepage. Deliberately unlike the theme's
+   default blockquote (which is a callout with a 5px accent bar): Garamond,
+   italic, and only a hairline rule. */
+.epigraph {
+  background: none;
+  border-left: 2px solid var(--global-theme-color);
+  margin: 0 0 1.5rem;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  font-family: "EB Garamond", Garamond, "Hoefler Text", Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.5;
+
+  p {
+    margin-bottom: 0.35rem;
+  }
+
+  cite {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+}
