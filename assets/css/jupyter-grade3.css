@@ -171,13 +171,6 @@ div#notebook {
   transition: 200ms ease;
 }
 
-.dropdown-menu .divider {
-  height: 1px;
-  margin: 0px 0px;
-  overflow: hidden;
-  background-color: rgba(180, 180, 180, 0.3);
-}
-
 .dropdown-menu > .disabled > a,
 .dropdown-menu > .disabled > a:hover,
 .dropdown-menu > .disabled > a:focus {
@@ -303,13 +296,6 @@ div.modal-footer > button:hover {
   outline: none;
 }
 
-.modal-content h4 {
-  font-family: sans-serif;
-  font-size: 16pt;
-  color: #303030;
-  padding: 5px;
-}
-
 .modal-body {
   background-color: #ffffff;
   position: relative;
@@ -400,7 +386,6 @@ li,
 h1,
 h2,
 h3,
-h4,
 pre,
 code,
 form,
@@ -521,28 +506,4 @@ body :focus .MathJax {
 .MathJax:focus,
 body :focus .MathJax {
   display: inline-block !important;
-}
-
-.completions {
-  position: absolute;
-  z-index: 110;
-  overflow: hidden;
-  border: medium solid rgba(240, 147, 43, 0.5);
-  box-shadow: none;
-  line-height: 1;
-}
-
-.completions select {
-  background: #ededed;
-  background-color: #ededed;
-  outline: none;
-  border: none;
-  padding: 0px;
-  margin: 0px;
-  margin-left: 2px;
-  overflow: auto;
-  font-family: monospace, monospace;
-  font-size: 11pt;
-  color: #303030;
-  width: auto;
 }
